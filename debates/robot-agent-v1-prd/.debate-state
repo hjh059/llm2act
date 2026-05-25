@@ -1,0 +1,23 @@
+version: "1.0"
+debate_name: "robot_agent V1.0 产品方案重设计"
+debate_slug: "robot-agent-v1-prd"
+topic: "参考已有的spec.md和design.md，重新设计 robot_agent V1.0 的产品方案"
+created_at: "2026-05-18T00:00:00Z"
+current_phase: 3
+current_round: 2
+total_phases: 5
+status: "in_progress"
+research_done: false
+intent_confirmed: true
+intent_confirmed_at: "2026-05-20T00:00:00Z"
+phase_statuses:
+  1: "completed"
+  2: "completed"
+  3: "in_progress"
+  4: "pending"
+  5: "pending"
+last_action: "advance_to_phase_3"
+last_action_at: "2026-05-26T00:00:00Z"
+user_interventions: 0
+backtrack_violations_total: 0
+backtrack_hard_violations: 0
